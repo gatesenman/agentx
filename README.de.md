@@ -22,6 +22,10 @@ Laufzeitinfrastruktur zum Ausführen von KI-Agenten über IDEs hinweg
 
 *`agentx install` und `agentx doctor` für Claude Code*
 
+![`agentx --help`: CLI-Befehle und Optionen (v1.0.0)](docs/screenshots/cli-help.png)
+
+*`agentx --help`: CLI-Befehle und Optionen (v1.0.0)*
+
 ## Installation
 
 [简体中文](README.md) · [English](README.en.md)

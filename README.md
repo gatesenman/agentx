@@ -22,6 +22,10 @@ Runtime infrastructure for running AI agents across IDEs
 
 *`agentx install` and `agentx doctor` for Claude Code*
 
+![`agentx --help` showing CLI commands and options (v1.0.0)](docs/screenshots/cli-help.png)
+
+*`agentx --help` showing CLI commands and options (v1.0.0)*
+
 ## Installation
 
 [简体中文](README.md) · [English](README.en.md)

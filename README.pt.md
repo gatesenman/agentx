@@ -22,6 +22,10 @@ Infraestrutura de execução para correr agentes de IA em vários IDE
 
 *`agentx install` e `agentx doctor` para Claude Code*
 
+![`agentx --help`: comandos e opções da CLI (v1.0.0)](docs/screenshots/cli-help.png)
+
+*`agentx --help`: comandos e opções da CLI (v1.0.0)*
+
 ## Instalação
 
 [简体中文](README.md) · [English](README.en.md)
