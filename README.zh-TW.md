@@ -39,6 +39,10 @@ agentx list
 
 *`agentx install` 與 `agentx doctor`（Claude Code）*
 
+![`agentx --help`：命令與選項（v1.0.0）](docs/screenshots/cli-help.png)
+
+*`agentx --help`：命令與選項（v1.0.0）*
+
 ## 安裝
 
 [簡體中文](README.md) · [English](README.en.md)

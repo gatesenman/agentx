@@ -22,6 +22,10 @@
 
 *Claude Code 向けの `agentx install` と `agentx doctor`*
 
+![`agentx --help`：CLI のコマンドとオプション（v1.0.0）](docs/screenshots/cli-help.png)
+
+*`agentx --help`：CLI のコマンドとオプション（v1.0.0）*
+
 ## インストール
 
 [简体中文](README.md) · [English](README.en.md)
