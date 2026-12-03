@@ -1,0 +1,53 @@
+# AgentX — infraestrutura de execução completa para agentes de IA em vários IDE
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Português** · [Русский](README.ru.md)
+
+Infraestrutura de execução para correr agentes de IA em vários IDE
+
+> Regras, fluxos de trabalho, competências, sistema de memória, cadeias de ferramentas e configurações de automação completos para agentes de codificação de IA.
+> Organizados por IDE, autónomos, prontos a colocar no seu projeto.
+> Modelados nas regras de trabalho completas e no comportamento em tempo de execução do Devin AI.
+
+[简体中文](README.md) · **English**
+
+> Os próprios ficheiros de regras estão escritos em chinês.
+
+## Capturas de ecrã
+
+![`agentx list` a mostrar os IDEs suportados](docs/screenshots/cli-list.png)
+
+*`agentx list` a mostrar os IDEs suportados*
+
+![`agentx install` e `agentx doctor` para Claude Code](docs/screenshots/cli-install-doctor.png)
+
+*`agentx install` e `agentx doctor` para Claude Code*
+
+## Instalação
+
+[简体中文](README.md) · [English](README.en.md)
+
+> Regras completas de um agente de programação com IA, fluxos de trabalho, competências, um sistema de memória, uma cadeia de ferramentas e configuração de automatização.
+> Organizado por IDE, autónomo e pronto a colocar num projeto.
+> Recriado a partir das regras de trabalho completas e do comportamento em execução do Devin AI.
+
+## Utilização
+
+cd /your/project
+agentx install claude-code           # Claude Code
+agentx install cursor                # Cursor
+agentx install claude-code cursor    # vários IDE de uma vez
+
+## Configuração
+
+cd /your/project
+agentx install claude-code           # Claude Code
+agentx install cursor                # Cursor
+agentx install claude-code cursor    # vários IDE de uma vez
+
+## Contribuir
+
+Issues e pull requests são bem-vindos. Consulte [CONTRIBUTING.md](CONTRIBUTING.md). Se existir [SECURITY.md](SECURITY.md), reporte problemas de segurança em privado conforme esse ficheiro, e siga [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) ao participar.
+
+## Licença
+
+Este repositório não inclui um ficheiro LICENSE, pelo que a licença não está especificada.
