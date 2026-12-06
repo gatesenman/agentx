@@ -36,14 +36,18 @@
 
 ## Использование
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # несколько IDE сразу
 
 ## Конфигурация
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # несколько IDE сразу

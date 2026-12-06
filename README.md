@@ -36,14 +36,18 @@ Runtime infrastructure for running AI agents across IDEs
 
 ## Usage
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # several IDEs at once
 
 ## Configuration
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # several IDEs at once

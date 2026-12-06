@@ -36,14 +36,18 @@
 
 ## 사용 방법
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # 여러 IDE를 한 번에
 
 ## 구성
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # 여러 IDE를 한 번에
