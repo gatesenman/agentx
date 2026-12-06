@@ -36,14 +36,18 @@ Laufzeitinfrastruktur zum Ausführen von KI-Agenten über IDEs hinweg
 
 ## Verwendung
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # mehrere IDEs auf einmal
 
 ## Konfiguration
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # mehrere IDEs auf einmal

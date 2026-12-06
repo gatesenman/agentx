@@ -30,15 +30,18 @@
 
 ### Option 1: CLI (recommended)
 
-```bash
 # Install the agentx CLI
+```bash
 curl -fsSL https://raw.githubusercontent.com/gatesenman/agentx/main/cli/install.sh | bash
+```
 
 # List supported IDEs
 agentx list
 
 # Install configs into your project (rule files + workflows + scripts + hooks)
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # several IDEs at once
@@ -56,28 +59,40 @@ agentx doctor claude-code
 agentx help
 ```
 
+```
+
 ### Option 2: copy manually
 
-```bash
 # Clone this repository
+```bash
 git clone https://github.com/gatesenman/agentx.git
+```
 
 # Copy the files for your IDE into your project
 # e.g. Claude Code
+```bash
 cp agentx/claude-code/CLAUDE.md /your/project/
+```
 
 # e.g. Cursor
+```bash
 cp agentx/cursor/.cursorrules /your/project/
 cp -r agentx/cursor/.cursor /your/project/
+```
 
 # e.g. Windsurf
+```bash
 cp agentx/windsurf/.windsurfrules /your/project/
 cp -r agentx/windsurf/.windsurf /your/project/
+```
 
 # e.g. GitHub Copilot / Codex
+```bash
 cp agentx/copilot/AGENTS.md /your/project/
+```
 
 # Install Git hooks (optional, works for every IDE)
+```bash
 cd /your/project && bash agentx/claude-code/hooks/install-hooks.sh
 ```
 

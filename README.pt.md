@@ -36,14 +36,18 @@ Infraestrutura de execução para correr agentes de IA em vários IDE
 
 ## Utilização
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # vários IDE de uma vez
 
 ## Configuração
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # vários IDE de uma vez

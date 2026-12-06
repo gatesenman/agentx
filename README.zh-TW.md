@@ -25,9 +25,11 @@
 | `qodo/` | Qodo (原 Qodo Gen) | `AGENTS.md` + `.qodo/agents/` | 複製到項目根目錄 |
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/gaosichun888/agentx/main/cli/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/gatesenman/agentx/main/cli/install.sh | bash
 
 agentx list
+
+```
 
 ## 介面截圖
 
@@ -53,14 +55,18 @@ agentx list
 
 ## 使用說明
 
+```bash
 cd /your/project
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # several IDEs at once
 
 ## 設定
 
+```bash
 cd /你的項目
+```
 agentx install claude-code           # Claude Code
 agentx install cursor                # Cursor
 agentx install claude-code cursor    # 同時安裝多個 IDE
