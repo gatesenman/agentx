@@ -98,7 +98,17 @@ cd /your/project && bash agentx/claude-code/hooks/install-hooks.sh
 
 ## Screenshots
 
-Real terminal output of the CLI run in an empty project (`cli/agentx`, ANSI output recorded with `script` and rendered to an image; the CLI prints Chinese messages):
+![`agentx list` showing supported IDEs](docs/screenshots/cli-list.png)
+
+*`agentx list` showing supported IDEs*
+
+![`agentx install` and `agentx doctor` for Claude Code](docs/screenshots/cli-install-doctor.png)
+
+*`agentx install` and `agentx doctor` for Claude Code*
+
+![`agentx --help` showing CLI commands and options (v1.0.0)](docs/screenshots/cli-help.png)
+
+*`agentx --help` showing CLI commands and options (v1.0.0)*
 
 ## What each IDE directory contains
 
